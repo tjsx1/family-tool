@@ -319,6 +319,40 @@ def test_kind_rules(client):
     assert {t["kind"] for t in client.get("/api/transactions?month=2026-12").json()} == {"credit", "transfer"}
 
 
+def test_expected_income(client):
+    """Ein erwarteter Eingang zählt als Einnahme, auch wenn der Absender sonst Gutschriften schickt. Der Saldo bleibt gleich."""
+    from datetime import date, datetime
+    from app import chat, notices
+    now = datetime.now().replace(hour=4, minute=0, second=0, microsecond=0)
+    day, month = now.date().isoformat(), now.strftime("%Y-%m")
+    client.put("/api/balances", json={"name": "Konto A", "kind": "bank", "amount_rp": 100000})
+    with db.session() as c:
+        c.execute("INSERT INTO recurring(kind,name,amount_rp,interval,due_month,start_month,match_text) VALUES ('income','Vereinssold',123450,'once',?,?,'Sold')", (now.month, month))
+        c.execute("INSERT INTO kind_rules VALUES (?,1,'credit',NULL)", (parsing.merchant_key("Gemeinde Muster"),))
+    total = lambda c: budget.cash(c, now.date())["total_rp"]
+    body = f'Abschlussdatum;Belastung;Gutschrift;Beschreibung1\n{day};;1234.50;"Gemeinde Muster; Sold 2026"\n{day};;80.00;Gemeinde Muster\n'
+    iid = client.post("/api/imports", files={"file": ("s.csv", body.encode())}, data={"source": "bank"}).json()["id"]
+    assert [r["kind"] for r in client.get(f"/api/imports/{iid}").json()["rows"]] == ["income", "credit"]   # die Steuer-Rückzahlung bleibt Gutschrift
+
+    push = lambda c, key, login="a@x.ch", text="CHF 1'234.50 wurden Ihrem Konto gutgeschrieben.": notices.receive(c, login, key * 32, "ubs", "Kontogutschrift", text, now)
+    last = lambda c: c.execute("SELECT * FROM notices ORDER BY id DESC LIMIT 1").fetchone()
+    with db.session() as c:
+        before = total(c)
+        assert before == 223450
+        push(c, "a")   # Konto unbekannt: nur ein Vorschlag, sonst fehlte der Betrag im Saldo
+        assert (last(c)["status"], last(c)["kind"], last(c)["description"]) == ("check", "income", "Vereinssold; Sold") and total(c) == before
+        ctx = {"today": date.today(), "said": set(), "actions": [], "undone": [], "person": "Alexander", "text": "Verein", "login": "a@x.ch"}
+        chat.t_zuordnen(c, ctx, last(c)["id"], "gutschrift", "vom Verein", konto="Konto A")
+        assert total(c) == before and budget.cash(c, now.date())["income"] == []
+        push(c, "b", text="CHF 1'234.50 wurden Ihrem Konto gutgeschrieben. ")   # schon eingetroffen: nicht nochmals
+        assert last(c)["kind"] != "income"
+        notices.drop(c, c.execute("SELECT id FROM notices WHERE status='booked'").fetchone()["id"])
+        assert total(c) == before
+        c.execute("DELETE FROM notices")
+        push(c, "c")   # Konto jetzt bekannt: von selbst gebucht
+        assert last(c)["status"] == "booked" and total(c) == before
+
+
 def test_tax(client, monkeypatch):
     def doc(i, title, year, *tags):
         return {"id": i, "title": title, "date": f"{year}-12-31", "url": "", "years": [year], "replaced": False, "duplicate": False,

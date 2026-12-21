@@ -320,6 +320,8 @@ def t_zuordnen(con, ctx, nr, art, text="", fixposten="", kategorie="", konto="",
         item = fixed_item(con, fixposten, kind in ("credit", "income"), n["at"][:7])
     elif kind == "purchase":
         item = guess_fixed(con, text, rp, n["at"][:7])
+    elif kind in ("credit", "income") and (item := budget.expected_income(con, n["at"][:10], rp, text, by_amount=True)):
+        kind = "income"
     if item:
         text, cid = f"{item['name'] if not fixposten else text or item['name']}; {item['match_text'].strip()}", item["category_id"]
     elif kategorie and (row := con.execute("SELECT id FROM categories WHERE name=?", (kategorie,)).fetchone()):
@@ -367,6 +369,10 @@ def t_buchung(con, ctx, betrag, richtung, text, konto, kategorie="", datum="", f
     if not fixposten and (rule := con.execute("SELECT * FROM kind_rules WHERE merchant_key=? AND inflow=?",
                                               (parsing.merchant_key(text), int(inflow))).fetchone()) and rule["kind"] != "transfer":
         kind, cid = rule["kind"], rule["category_id"]
+    if inflow and not fixposten and (item := budget.expected_income(con, day.isoformat(), rp, text, by_amount=True)):
+        kind, cid = "income", None
+        if item["match_text"].strip().casefold() not in text.casefold():
+            text = f"{text}; {item['match_text'].strip()}"
     if inflow and kind == "credit" and "twint" in text.casefold():
         text = re.sub(r"\s*\(?(per|via)?\s*twint\)?", "", text, flags=re.I).strip(" ,;-") + "; Gutschrift UBS TWINT"  # wie die Bank es schreibt
     signed = -rp if inflow else rp

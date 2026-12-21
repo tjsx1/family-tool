@@ -144,6 +144,8 @@ def book(c, nid: int, amount_rp: int, description: str, kind: str, category_id=N
             kind, category_id = rule["kind"], rule["category_id"]
         elif kind != "transfer" and (rule := c.execute("SELECT category_id FROM merchant_rules WHERE merchant_key=?", (key,)).fetchone()):
             category_id = rule["category_id"]
+        if kind == "credit" and budget.expected_income(c, n["at"][:10], amount_rp, description):
+            kind, category_id = "income", None
     tid = c.execute("INSERT INTO transactions(import_id,date,description,merchant_key,amount_rp,kind,category_id,category_locked) VALUES (NULL,?,?,?,?,?,?,?)",
                     (n["at"][:10], description, key, -amount_rp if inflow else amount_rp, kind, None if kind in ("income", "transfer") else category_id, int(locked))).lastrowid
     c.execute("UPDATE notices SET status='booked', reason='', tx_id=?, amount_rp=? WHERE id=?", (tid, amount_rp, nid))
@@ -254,10 +256,17 @@ def receive(c, login: str, key: str, app: str, title: str, text: str, at: dateti
             r["reason"] = "Betrag passt zu diesem Posten, bitte bestätigen"
     elif debit:
         r["reason"] = "Zweimal dieselbe Meldung, vielleicht zwei Zahlungen" if repeat else "Empfänger steht nicht in der Meldung"
-    inflow = int(r["kind"] == "credit" or (r["kind"] == "transfer" and bool(INFLOW.search(f"{title}\n{text}"))))
+    # Erwarteter Eingang (Lohn, Sold): die Meldung nennt den Erkennungstext selten, der genaue Betrag reicht.
+    income = budget.expected_income(c, stamp[:10], r["amount_rp"], r["description"], by_amount=True) \
+        if app == "ubs" and r["status"] == "check" and r["kind"] == "credit" and r["amount_rp"] else None
+    if income:
+        r.update(kind="income", description=f"{income['name']}; {income['match_text'].strip()}", reason="Betrag passt zu dieser Einnahme, bitte bestätigen")
+    inflow = int(r["kind"] in ("credit", "income") or (r["kind"] == "transfer" and bool(INFLOW.search(f"{title}\n{text}"))))
     acc = c.execute("SELECT account FROM notice_accounts WHERE login=? AND app=? AND card=?", (login, app, r["card"])).fetchone()
     if not acc and r["card"] and (acc := c.execute("SELECT account FROM notice_accounts WHERE login=? AND card=? AND account<>'' LIMIT 1", (login, r["card"])).fetchone()):
         c.execute("INSERT OR REPLACE INTO notice_accounts VALUES (?,?,?,?)", (login, app, r["card"], acc["account"]))   # dieselbe Karte, über eine andere App schon zugeordnet
+    if income and acc and acc["account"]:   # ohne Konto fiele die Einnahme aus dem Saldo, ohne dass ein Stand steigt
+        r.update(status="booked", reason="")
     nid = c.execute("INSERT INTO notices(login,key,app,title,text,at,card,account,status,reason,amount_rp,description,kind,inflow) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
                     (login, key, app, title, text, stamp, r["card"], acc["account"] if acc else "", r["status"], r["reason"], r["amount_rp"], r["description"], r["kind"], inflow)).lastrowid
     if r["status"] == "dismissed" or not r["amount_rp"]:

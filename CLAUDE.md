@@ -11,7 +11,7 @@
 - Betragsänderungen über `/recurring/{id}/change`, sonst ändern sich vergangene Monate.
 - Schemaänderung: neue Migration an `db.MIGRATIONS` anhängen, bestehende nie ändern.
 - UI Deutsch (Schweiz), kein ß, muss bei 360 px und im Dark Mode funktionieren.
-- Familienbudget: Geld zwischen den Erwachsenen ist `transfer`. Gelernte Arten stehen in `kind_rules` (Gegenpartei + Richtung).
+- Familienbudget: Geld zwischen den Erwachsenen ist `transfer`. Gelernte Arten stehen in `kind_rules` (Gegenpartei + Richtung). Eine erwartete Einnahme (`budget.expected_income`: Erkennungstext, Betrag ±10%) geht der gelernten Regel vor.
 - Bestätigte Abos (`subscriptions`) zählen in der Übersicht als Fixkosten, mit dem echten Betrag. `is_sub` ist nur die Markierung Abo/Fixkosten.
 - Kartenrechnungen auf dem Konto ohne importierte Karte zählen als Ausgabe (`budget.open_bills`, live berechnet); mit Karte sind sie neutral. Familien-TWINT ohne sichtbaren Abgang wird davon abgezogen. Beim Import einer neuen Karte prüfen, dass «TWINT *Geld an <Partner>» als `transfer` gilt.
 - Verträge: `contracts.py` liest Paperless-Dokumente mit dem lokalen Modell, gespeichert wird erst nach Bestätigung. `forecast.py` rechnet Fixkosten im Monat der Fälligkeit.

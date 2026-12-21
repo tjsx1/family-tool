@@ -101,6 +101,26 @@ def prepaid(con, item, month: str) -> bool:
         (add_months(month, -1), item["kind"] == "income", item["amount_rp"], item["amount_rp"], needle)).fetchone() is not None
 
 
+def expected_income(con, day: str, amount_rp: int, text: str, by_amount=False) -> dict | None:
+    """Erwartete Einnahme, die dieser Eingang (Betrag positiv) ist. Sie geht einer gelernten Regel des Absenders vor.
+
+    Massgebend ist der Erkennungstext, Betrag ±10%. Mit by_amount reicht auch genau der Betrag, wenn er nicht rund ist
+    und die Einnahme noch fehlt; dann gehört der Erkennungstext in die Buchung, sonst zählt der Posten weiter als offen."""
+    month, exact = day[:7], None
+    for i in recurring(con):
+        needle = i["match_text"].strip()
+        if i["kind"] != "income" or not needle or not is_due(i, month):
+            continue
+        plan = planned(i, month)
+        if needle.casefold() in text.casefold() and abs(amount_rp - plan) * 10 <= plan:
+            return i
+        if by_amount and amount_rp == plan and amount_rp % 1000 and not con.execute(
+                "SELECT 1 FROM transactions WHERE substr(date,1,7)=? AND kind='income' AND instr(lower(description), lower(?))>0 LIMIT 1",
+                (month, needle)).fetchone():
+            exact = exact or i
+    return exact
+
+
 def skipped(con, item, month: str) -> bool:
     """Schon im Vormonat bezahlt, oder vergangener Monat mit vollständigen Kontodaten, aber ohne diese Zahlung."""
     needle = item["match_text"].strip()

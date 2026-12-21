@@ -699,6 +699,8 @@ def apply_kind_rules(c, rows: list[dict]):
         hit = rules.get((parsing.merchant_key(r["description"]), int(r["amount_rp"] < 0)))
         if hit and r["kind"] != "payment":
             r["kind"], r["category_id"] = hit["kind"], hit["category_id"]
+        if r["amount_rp"] < 0 and r["kind"] == "credit" and budget.expected_income(c, r["date"], -r["amount_rp"], r["description"]):
+            r["kind"], r["category_id"] = "income", None
 
 
 @app.patch("/api/transactions/{tid}")
