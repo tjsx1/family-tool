@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app">Family Tool</string>
+    <string name="store">In Paperless ablegen</string>
+    <string name="listener">Family Tool: Zahlungen von Google Pay, TWINT und UBS</string>
+    <color name="brand">#4c2fb0</color>
+    <color name="nav">#ffffff</color>
+    <bool name="navlight">true</bool>
+    <style name="App" parent="@android:style/Theme.DeviceDefault.DayNight">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:statusBarColor">@color/brand</item>
+        <!-- wie die Fussleiste der Webseite -->
+        <item name="android:navigationBarColor">@color/nav</item>
+        <item name="android:windowLightNavigationBar">@bool/navlight</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:colorAccent">#7a5fe0</item>
+    </style>
+</resources>

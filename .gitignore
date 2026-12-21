@@ -1,0 +1,12 @@
+data/
+.env
+.env.*
+!.env.example
+CLAUDE.local.md
+tests/test_private.py
+.claude/
+.venv/
+node_modules/
+web/dist/
+__pycache__/
+.pytest_cache/

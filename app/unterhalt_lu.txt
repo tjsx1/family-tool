@@ -1,0 +1,287 @@
+# Abgrenzungskatalog Liegenschaftsunterhalt, Luzerner Steuerbuch Band 1, § 39 Nr. 4 (gültig ab Steuerperiode 2023), Stand 01.01.2024.
+# Nur die Spalten für selbst bewohnte Häuser. Zeile: Buchstabe|abziehbar|davon Energiesparen|Rest ist W=wertvermehrend, L=Lebenshaltung|Text. «teils» = im Einzelfall aufteilen.
+= 6.1.1 | Fassade
+a|1|||Neubemalung
+b|1|||Fassadenreinigung (inkl. Versiegelung)
+c|1|||Reparatur
+= 6.1.1 Renovation | Fassadenrenovation
+a|2/3||W|Überdecken einer vorbestandenen Verkleidung (auch Schindeln) durch Eternit, Aluminium, Naturstein
+b|1|||Ersatz einer vorbestandenen Verkleidung
+c|1|1/2||Wärmedämmung (Isolation), Fassadenisolation inkl. Verkleidung, Anpassen der Fensterbänke, hinterlüftete Wärmedämmung
+= 6.1.1 Fenster | Fenster
+a|0||W|Neueinbau
+b|1|1/3||Ersatz von Fenstern (inkl. Dachfenster) durch energetisch bessere Fenster (2-fach und 3-fach Verglasung)
+c|1|||Reparatur oder gleichwertiger Ersatz
+d|0||W|Einbruchschutz (Aufrüstung)
+= 6.1.1 Scheiben | Fensterscheiben
+a|1|||Ersetzen gebrochener Glasscheiben (sofern nicht durch Versicherung gedeckt)
+= 6.1.1 Storen | Storen und Sonnenstoren
+a|0||W|Neueinbau
+b|1|||Reparatur oder Ersatz
+= 6.1.1 Läden | Fensterläden, Rollläden, Jalousien
+a|0||W|Neueinbau
+b|1|||Reparatur
+c|1|1||Ersatz (inkl. elektrischer Antrieb)
+d|2/3|2/3|W|Rollläden anstelle von Fensterläden
+e|2/3||W|Ersetzen von Fensterläden aus Holz durch Läden aus Aluminium
+= 6.1.1 Insektenschutz | Insektenschutzgitter
+a|0||W|Neueinbau
+b|1|||Gleichwertiger Ersatz
+= 6.1.1 Windfang | Windfang
+a|1|1||Neueinbau
+b|1|||Reparatur oder Ersatz
+= 6.1.1 Balkon | Balkon und Terrasse
+a|1|||Auftragen einer Bodenfarbe auf Zementboden
+b|1|||Bodenabdichtung
+c|1|1/3||Abdichten und Isolieren des Terrassenbodens sowie Verlegen eines Bodenbelages auf die Isolation
+= 6.1.2 | Gerüst
+a|teils|||Gerüstkosten proportional nach den Anteilen Unterhalts- und Anlagekosten
+= 6.1.3 | Betonsanierung
+a|1|||Betonsanierungen
+= 6.1.4 | Brandmauer
+a|0||W|Erstellung
+b|1|||Reparatur oder Ersatz
+= 6.1.5 | Wintergarten
+a|0||W|Erstellung
+b|1|||Reparatur oder Ersatz
+= 6.2.1 | Dach
+a|0||W|Erstellung
+b|1|||Reparatur oder Ersatz
+c|1|1/2||Isolation Dach/Unterdach
+= 6.2.1 Spengler | Spenglerarbeiten
+a|0||W|Neueinbau
+b|1|||Reparatur oder Ersatz
+= 6.2.1 Blitzableiter | Blitzableiter
+a|0||W|Neueinbau oder Erweiterung infolge Anbau
+b|1|||Reparatur oder Ersatz
+= 6.2.2 | Estrichausbau
+a|0||W|Einbau von Zimmern oder Wohnungen
+= 6.2.3 | Hausbock und Schwamm
+a|1|||Kosten für deren Bekämpfung (Holzbehandlung)
+= 6.3.1 | Maler- und Tapezierarbeiten, Wand- und Deckenverkleidungen innen
+a|1|||Auffrischen, Reparatur, gleichwertiger Ersatz
+b|teils||W|Im Zusammenhang mit Umbauarbeiten und Anbauarbeiten im Verhältnis
+c|0||W|Erstbeschichtung oder -verkleidung
+d|1|1||Anbringen einer inneren Isolation an Wänden oder Kellerdecken, inkl. Verkleidung und Malerarbeiten
+e|1|1||Anbringen von Fugendichtungen
+= 6.3.1 Verkleidung | Wand- und Deckenverkleidungen als Ersatz für fällige Gipser- und Malerarbeiten
+a|1|1/3||Verkleidung aus Holz oder schalldämmend inkl. Malerarbeiten und Isolation
+= 6.3.1 Platten | Plattenarbeiten, Fliesen
+a|1|||Reparatur oder Ersatz
+b|1/2||W|In Wohnraum, Küche oder Badezimmer anstelle von Malerarbeiten
+= 6.3.1 Trennwand | Trennwände
+a|0||W|Ersteinbau (z.B. alt 1 Zimmer, neu 2 Zimmer)
+= 6.3.1 Türen | Türen, Kipptore, Garagentore
+a|0||W|Ersteinbau infolge Um- und Anbau oder für Neubauten
+b|1|||Reparatur oder Ersatz (inkl. elektrischer Antrieb)
+c|0||W|Einbruchschutz (Aufrüstung)
+= 6.3.2 | Treppen, Treppenhaus, Geländer
+a|1|||Reparatur oder Ersatz
+b|1/3||W|Ersetzen einer Holztreppe durch eine Betontreppe inkl. Folgekosten
+= 6.3.3 | Lift
+a|0||W|Ersteinbau
+b|1|||Reparatur oder Ersatz
+= 6.4.1 | Bodenbeläge in geheizten Wohnräumen
+a|1|||Ersatz mit gleichwertiger Qualität: Parkett, Kunststoffbeläge oder Spannteppiche
+b|2/3||W|Ersatz in besserer Qualität
+c|2/3||W|Im Zusammenhang mit kleineren Umbauarbeiten neu verlegen auf bestehendem Holzboden oder Inlaid, nur wenn die Räume früher bewohnbar waren
+d|0||W|Wenn früher nicht bewohnbar
+e|0||W|Neu verlegen infolge grösserer Umbauarbeiten oder Anbauten auf Zementunterlagsboden
+f|2/3||W|Parkett- oder Plattenbelag anstelle vorbestandener anderer Beläge
+= 6.5.1 | Küche
+a|0||W|Ersteinbau
+b|2/3||W|Gesamtumbau inkl. fest eingebaute Geräte, Kombination, Platten- und Malerkosten sowie Installationen mit entsprechendem Mehrwert
+c|1|||Reparatur
+d|1|||Ersatz
+= 6.5.1 Herd | Kochherd, Backofen, Geschirrspüler
+a|0||W|Ersteinbau
+b|1|||Reparatur
+c|1|1||Ersetzen durch Geräte mit besserer Energie-Effizienz
+d|1|||Umstellen von Gas auf elektrisch oder umgekehrt
+= 6.5.1 Kühlschrank | Kühlschrank, Tiefkühlschrank, andere Küchengeräte
+a|0||W|Ersteinbau
+b|1|||Reparatur
+c|1|1||Ersetzen durch Geräte mit besserer Energie-Effizienz
+= 6.5.2 | Badezimmer
+a|0||W|Ersteinbau
+b|2/3||W|Gesamtumbau inkl. sanitäre Ersatzteile, Platten- und Malerkosten sowie Installationen mit entsprechendem Mehrwert
+c|1|||Reparatur
+d|1|||Ersatz
+= 6.5.3 | Waschmaschine, Tumbler
+a|0||W|Erstmalige Anschaffung
+b|1|||Reparatur
+c|1|1||Ersetzen durch Gerät mit besserer Energie-Effizienz
+= 6.6.1 | Heizkessel, Brenner
+a|1|||Reparatur
+b|1|1||Ersatz durch teils modernere Anlage
+= 6.6.2 | Umstellung auf Gas- oder andere Systeme
+a|1|1||Bei bestehender Holz-, Kohle- oder Ölzentralheizung
+b|1/2||W|Ersetzen einer Warmluftetagenheizung, Ölofen oder Holz- und Kohleofen durch eine Zentralheizung (Öl, Gas)
+= 6.6.3 Solar | Thermische Solaranlage
+a|1|1||Ersteinbau
+b|1|||Reparatur
+c|1|1||Ersatz
+= 6.6.3 | Ersatz der bestehenden Heizung
+a|1|1||Pellets, Holz, Wärmepumpe anstelle von Öl, Gas, Elektroheizung
+b|1|||Reparatur
+c|1|1||Ersatz ganzer Systeme mit gleichem Heizmedium
+= 6.6.4 | Zusätzliche Installationen an der Heizung
+a|1|1||Automatische Regulierung der Wärmeproduktion
+b|1|1||Ersatz bestehender Heizkörperventile durch Thermostatenventile
+c|1|1||Elektronische Heiz- oder Wärmekostenverteiler, Öldurchlauf- oder Betriebsstundenzähler, Begrenzung von Stillstandsverlusten
+= 6.6.5 | Heizöltank
+a|0||W|Ersteinbau inkl. Tankraum
+b|1|||Ersatz, Tanksanierung (Verkleidung)
+c|0||W|Umbau Tankraum nach Entfernen des Öltanks
+= 6.6.6 | Cheminée, Kamin, Schwedenofen
+a|1/2||W|Einfaches Cheminée umbauen in Warmluftcheminée
+b|1|||Reparatur oder Ersatz
+c|1|||Kaminsanierung durch Einziehen eines rostfreien Stahlrohres
+d|1|1||Kaminsanierung im Zusammenhang mit Ersatz des Wärmeerzeugers
+= 6.6.7 | Fernwärme, Wärmecontracting
+a|1|1||Ausserbetriebnahme einer bestehenden Heizungsanlage
+b|1|1||Anschluss an eine Fernwärme-Heizzentrale als Ersatz einer bestehenden Heizungsanlage
+c|1|1||Leitungsbau und wiederkehrende Grundkosten (ohne Betriebs- und Energiekosten)
+d|1/2|1/2|L|Nicht aufteilbare Grundkosten
+= 6.6.8 | Boiler
+a|0||W|Ersteinrichtung, Neuinstallation und zusätzliche Einrichtung
+b|1/2||W|Ersatz anstelle eines Durchlauferhitzers oder eines Kleinboilers
+c|1|||Reparatur
+d|1|1||Gleichwertiger Ersatz
+= 6.6.9 | Lüftung, Klimaanlage, Dampfabzug
+a|0||W|Ersteinbau
+b|1|||Reparatur oder Ersatz ähnlicher Installationen
+= 6.7.1 | Leitungen (Wasser, Heizung, Elektrisch, Gas)
+a|2/3||W|Anpassen gemäss Vorschrift an die Norm
+b|1|||Entkalken von Warmwasserleitungen
+c|1|1||Wärmedämmung von Leitungen
+d|0||W|Verkabelung für Telefon und Fernsehgeräte
+e|0||W|Einmalige Anschlussgebühren
+= 6.7.2 | Wasser-Enthärtungsanlage
+a|0||W|Ersteinbau
+b|1|||Reparatur oder Ersatz
+= 6.7.3 | Elektrische Installationen
+a|1|||Leitungsumänderungen, ohne Erweiterung (Mehrwert) und ohne Beleuchtungskörper
+b|1|1/2||Stromsparmassnahmen an ortsfesten Anlagen (z.B. Drehzahlregulierung von Pumpen und Ventilatoren)
+c|1|||Ersatz von Kupferleitungen (CKW, TV) auf Glasfaser
+= 6.7.4 | Antennen
+a|0||W|Ersteinbau
+b|1|||Reparatur oder Ersatz
+= 6.7.5 | Brand- und Einbruchschutz
+a|0||W|Ersteinbau von Alarm-, Überwachungs- und Löschanlagen
+b|1|||Reparatur oder Ersatz
+c|1|||Anschaffung und Ersatz der Handfeuerlöscher (abzüglich Subventionen)
+= 6.7.6 | Photovoltaik, Wind, Biogas
+a|1|1||Photovoltaik-Aufdach: erstmalige Installation auf oder an bestehendem Gebäude
+b|1|3/4||Photovoltaik-Indach: erstmalige Installation auf oder an bestehendem Gebäude
+c|1|1||Abnahmegebühren
+d|1|||Reparatur
+e|1|1||Ersatz
+= 6.7.7 | E-Ladestation und Stromspeicher
+a|0||L|Mobile Ladestation
+b|1|1||Fest installierte Ladestation, neu oder Ersatz
+c|1|1||Batteriespeicher
+d|0||L|Plug-&-Play-Solaranlage
+= 6.7.8 | Rückgewinnung von Wärme
+a|1|1||Zweckmässige Anlagen zur Rückgewinnung von Wärme, über das gesetzliche Mass hinaus
+= 6.8.1 | Garten
+a|0||W|Erstmaliges Ansetzen, Anlegen
+b|1|||Erhalt des Gartens: Pflege und Ersatz mehrjähriger Pflanzen, Sträucher, Bäume und Rasenunterhalt, ohne Gewinnung von Früchten
+c|0||W|Erstmalige Anschaffung Rasenmäher und Gartengeräte für die Pflege mehrjähriger Pflanzen
+d|1|||Reparatur oder Ersatz davon (inkl. Rasenmähroboter)
+e|2/3||W|Gesamtsanierung Garten oder Umgebung mit entsprechendem Mehrwert
+= 6.8.1 Mauern | Feste Einfriedung, Zaun, Stütz- und Gartenmauern
+a|0||W|Ersteinbau, Erweiterung
+b|1|||Reparatur oder gleichwertiger Ersatz
+c|2/3||W|Bessere Qualität oder Terraingewinnung
+d|2/3||W|Ersatz von Böschungssicherungen aus Holz oder Betonelementen durch Stützmauer
+= 6.8.1 Wege | Zufahrt, Gartenweg, Plätze
+a|0||W|Erster Belagseinbau (Teerung, Pflastersteine)
+b|1|||Reparatur oder Ersatz
+= 6.8.1 Licht | Aussenbeleuchtung
+a|0||W|Ersteinbau
+b|1|1||Ersatz
+= 6.8.1 Boden | Bodenverbesserungen
+a|0||W|Drainage, Entwässern, Humusieren, Stützen
+= 6.8.2 | Kanalisation und Hauszuleitungen inkl. Aushub
+a|0||W|Ersteinbau
+b|1|||Reparatur oder Ersatz
+c|0||W|Vergrösserung, Erweiterung infolge Anbau
+d|0||W|Einmalige Anschlussgebühren
+= 6.8.2 Schächte | Kanalisationen, Gruben, Schächte
+a|0||W|Anschluss
+b|1|||Reinigen (Kanalspülung) und Entleeren
+c|1|||Ausser Betrieb nehmen der Klärgrube
+= 6.8.2 Wasser | Wasser- und Hauszuleitung
+a|1|||Anschliessen an ein anderes Verteilernetz, ohne einmalige Anschlussgebühr
+= 6.8.3 | Entfeuchten der Kellerwände
+a|0||W|Erstellen oder Anbringen von Sickerleitungen, Entfeuchtungsgeräten
+b|1|||Abdichtungsarbeiten am Gebäude, inkl. Ersatz von fest installierten Entfeuchtungsgeräten, Drainagen
+= 6.8.4 | Schwimmbad, Schwimmteich
+a|0||W|Ersteinbau, inkl. Abdeckung, Beheizung, Pumpen
+b|1|||Reparatur oder Ersatz
+= 6.8.5 | Trennsystem
+a|0||W|Anschliessen des Oberflächenwassers an Trennsystem
+b|0||W|Anschlussgebühr
+c|1|||Reparatur oder Ersatz
+= 6.9.1 | Rechtskosten, Beiträge an Gemeinden
+a|1|||Anwalts- und Prozesskosten im Zusammenhang mit Mietangelegenheiten
+b|1|||Anwalts- und Prozesskosten für Abwehr wertvermindernder Massnahmen (z.B. Baueinsprachen)
+c|0||W|Entgelt für Rückzug einer Einsprache bei Bauvorhaben
+d|0||W|Schuldbrieferrichtung
+e|0||W|Vermessungen, Parzellierung, Beurkundungskosten, Grundbuchgebühren
+f|0||W|Einmalige Perimeter- und Anstösserbeiträge an Gemeinden für Strassen
+= 6.9.2 | Architekten- und Ingenieurhonorare, GEAK
+a|0||W|Im Allgemeinen
+b|teils|||Im Zusammenhang mit Renovationsarbeiten
+c|0||W|Umbauarbeiten, Anbauten, Neubau
+d|1|1||Machbarkeitsstudie im Sinne des Energiesparens und des Umweltschutzes
+e|1|1||Erstellen GEAK, GEAK Plus
+f|0||W|Erstellen GEAK Neubau
+= 6.9.3 | Baubewilligung, Bauprojektkosten
+a|0||W|Umbauarbeiten und Anbauten für realisierte Projekte
+b|1|1||Für energiesparende und Umweltschutzmassnahmen
+c|0||W|Baugrunduntersuchung
+d|0||W|Quartierplanungskosten
+e|1|1||Energieberatungen
+= 6.9.4 | Abbruch, Deponie, Entsorgung, Bauendreinigung
+a|2/3||W|Abbruch einer Mauer, bisher 2, neu 1 Zimmer
+b|1|1||Rückbaukosten im Hinblick auf Ersatz-Neubau
+c|1|||Abbruch und Entsorgung bei gleichwertigem Ersatz von Bauteilen
+d|0||W|Bauversicherungsprämie
+e|0||W|Räumungskosten bei Abbruch ohne Ersatzneubau
+f|0||L|Entsorgungskosten für Altgeräte
+g|teils|||Bauendreinigung nach Umbau oder Renovation, proportional
+= 6.9.5 | Wartung, Serviceabonnemente
+a|1|||Garantie- und Servicepaket für Einbaugeräte
+b|1|||Wartung und Serviceabos für Gebäudeteile, eingebaute Einrichtungen und Geräte (Dach, Photovoltaik, Heizung, Waschmaschine)
+= 6.10.1 | Betrieb der Heizung, Warmwasser, Lüftung
+a|0||L|Brennstoffe und Energie (Heizöl, Gas, Holz, Pellets)
+b|0||L|Elektrizität zum Betrieb von Brennern und Pumpen
+c|1|||Entkalken Warmwasseranlage, Boiler, Leitungsnetz, Wasserenthärtungsmittel
+d|1|||Kaminfegerarbeiten, Feuerungs- und Brennerkontrolle
+e|1|||Periodische Revision der Heizungsanlage, einschliesslich Öltank
+f|1|||Versicherungsprämien ausschliesslich für die Heizungsanlage
+g|1|||Verwaltungskosten im Zusammenhang mit dem Betrieb der Heizungsanlage
+h|1|||Wartungskosten im Allgemeinen
+= 6.10.2 | Verwaltung
+c|0||L|Mitglieder- und Kursbeiträge (Hauseigentümerverband, Hausverein)
+= 6.10.3 | Versicherungen, Liegenschaftssteuern
+a|0||L|Hausratversicherung
+b|1|||Kombinierte Versicherungen: nur die Prämien, die das Gebäude betreffen
+c|1|||Gebäudeversicherung: Brand, Glasbruch, Wasserschaden, Gebäudehaftpflicht
+d|1|||Liegenschaftssteuer
+e|1|||Periodische Perimeterbeiträge, Beiträge an Strassengenossenschaft
+= 6.10.4 | Nebenkosten
+a|0||L|Alarmanlage: Abo, Gebühren, Überwachung
+b|0||L|Hauswartung
+c|0||L|Reinigung
+d|0||L|Schneeräumung, Anschaffung und Betrieb von Schneeräumungsmaschinen
+e|0||L|Schwimmbad Betrieb (Wasser, Strom, Chemikalien, Filter)
+f|0||L|Verbrauchskosten für Strom, Kehricht, Wasser, Abwasser
+g|0||L|Blumen- und Gemüsegarten, Jäten, Kiespflege, Früchte und Beeren
+h|0||L|Werkzeuge für Garten und Haushalt, Heimwerkergeräte, Leitern, Besen, Laubbläser
+i|0||L|Wiederkehrende Betriebskosten und Benützungsgebühren (Kabel-TV usw.)
+j|0||L|Wohnungsräumung
+k|1|||Serviceabonnemente
+l|0||L|Garantie- und Servicepaket für nicht eingebaute Geräte

@@ -1,0 +1,34 @@
+name: family-tool
+
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    # Nur lokal erreichbar: es gibt kein Login. Von aussen nur über `tailscale serve`, das den Benutzer mitschickt
+    # (ALLOWED_USERS). Nie direkt auf die Tailscale-IP binden, sonst kommt jeder im Tailnet ohne Prüfung hinein.
+    ports:
+      - "127.0.0.1:8070:8070"
+    volumes: ["./data:/srv/data"]
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    environment:
+      TZ: Europe/Zurich
+      # Alles Freiwillige kommt aus .env, siehe .env.example
+      LLM_URL: ${LLM_URL:-}
+      LLM_MODEL: ${LLM_MODEL:-}
+      JOKE_URL: ${JOKE_URL:-}
+      JOKE_MODEL: ${JOKE_MODEL:-}
+      PAPERLESS_URL: ${PAPERLESS_URL:-}
+      PAPERLESS_TOKEN: ${PAPERLESS_TOKEN:-}
+      PAPERLESS_INSECURE: ${PAPERLESS_INSECURE:-}
+      HA_URL: ${HA_URL:-}
+      HA_TOKEN: ${HA_TOKEN:-}
+      HA_POWER_SENSOR: ${HA_POWER_SENSOR:-sensor.stromzahler_bezug}
+      POWER_YEAR: ${POWER_YEAR:-}
+      POWER_RP_PER_KWH: ${POWER_RP_PER_KWH:-}
+      POWER_BASE_RP: ${POWER_BASE_RP:-}
+      ALLOWED_USERS: ${ALLOWED_USERS:-}
+      ALLOWED_HOSTS: ${ALLOWED_HOSTS:-localhost,127.0.0.1}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8070/api/health', timeout=3)"]
+      interval: 30s
+      timeout: 5s
